@@ -5,9 +5,9 @@ This repository contains the public artifact for the paper *MergeEvo: Software U
 ## Layout
 
 - `MergeEvo/cpp`: C/C++ main implementation.
-- `MergeEvo/java`: placeholder for the Java implementation, to be added separately.
+- `MergeEvo/java`: Java main implementation.
 - `data/overall_results.xlsx`: summarized experimental results for both C/C++ and Java.
 - `data/cpp/RQ*`: packaged C/C++ result artifacts organized by research question.
-- `data/java`: placeholder for Java detailed results, to be added separately.
+- `data/java/RQ*`: packaged Java result artifacts organized by research question.
 
-The uploaded C/C++ code excludes ablation and evaluation scripts and contains no API keys. LLM access is configured through environment variables at runtime.
+The uploaded code excludes ablation and evaluation scripts and contains no API keys. LLM access is configured through environment variables at runtime.
